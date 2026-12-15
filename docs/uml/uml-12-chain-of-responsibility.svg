@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="782pt" height="724pt"
+ viewBox="0.00 0.00 782.10 723.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 694.8)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-28.8,28.8 -28.8,-694.8 753.3,-694.8 753.3,28.8 -28.8,28.8"/>
+<text text-anchor="start" x="89.25" y="-642.2" font-family="Inter" font-weight="bold" font-size="26.00">Chain of Responsibility (behavioral, bonus)</text>
+<g id="node1" class="node">
+<title>User</title>
+<polygon fill="#e8edf3" stroke="transparent" points="120.5,-598.5 120.5,-627.5 240.5,-627.5 240.5,-598.5 120.5,-598.5"/>
+<text text-anchor="start" x="164" y="-610.3" font-family="Inter" font-weight="bold" font-size="14.00">User</text>
+<text text-anchor="start" x="121.5" y="-589.5" font-family="Inter" font-size="10.00">+ id : String</text>
+<text text-anchor="start" x="121.5" y="-576.5" font-family="Inter" font-size="10.00">+ username : String</text>
+<text text-anchor="start" x="121.5" y="-563.5" font-family="Inter" font-size="10.00">+ password : String</text>
+<text text-anchor="start" x="121.5" y="-550.5" font-family="Inter" font-size="10.00">+ name : String</text>
+<text text-anchor="start" x="121.5" y="-537.5" font-family="Inter" font-size="10.00">+ role : Role</text>
+<text text-anchor="start" x="121.5" y="-524.5" font-family="Inter" font-size="10.00">+ safetyOfficer : boolean</text>
+<text text-anchor="start" x="121.5" y="-511.5" font-family="Inter" font-size="10.00">+ trainings : Set&lt;String&gt;</text>
+<text text-anchor="start" x="123.5" y="-493.3" font-family="Inter" font-size="14.00"> </text>
+<polygon fill="#2b3645" stroke="#2b3645" points="119.5,-598.5 119.5,-598.5 241.5,-598.5 241.5,-598.5 119.5,-598.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="119.5,-507.5 119.5,-507.5 241.5,-507.5 241.5,-507.5 119.5,-507.5"/>
+<polygon fill="none" stroke="#2b3645" points="119.5,-486 119.5,-629 241.5,-629 241.5,-486 119.5,-486"/>
+</g>
+<g id="node2" class="node">
+<title>Reservation</title>
+<polygon fill="#e8edf3" stroke="transparent" points="1.5,-364.5 1.5,-401.5 322.5,-401.5 322.5,-364.5 1.5,-364.5"/>
+<text text-anchor="start" x="121" y="-384.3" font-family="Inter" font-weight="bold" font-size="14.00">Reservation</text>
+<text text-anchor="start" x="129.5" y="-374.3" font-family="Inter" font-size="9.00" fill="#3b4a5c">Context (State)</text>
+<text text-anchor="start" x="2.5" y="-355.5" font-family="Inter" font-size="10.00">+ id : String</text>
+<text text-anchor="start" x="2.5" y="-342.5" font-family="Inter" font-size="10.00">+ resourceId : String</text>
+<text text-anchor="start" x="2.5" y="-329.5" font-family="Inter" font-size="10.00">+ userId : String</text>
+<text text-anchor="start" x="2.5" y="-316.5" font-family="Inter" font-size="10.00">+ start : LocalDateTime</text>
+<text text-anchor="start" x="2.5" y="-303.5" font-family="Inter" font-size="10.00">+ end : LocalDateTime</text>
+<text text-anchor="start" x="2.5" y="-290.5" font-family="Inter" font-size="10.00">+ purpose : String</text>
+<text text-anchor="start" x="2.5" y="-277.5" font-family="Inter" font-size="10.00">+ note : String</text>
+<text text-anchor="start" x="2.5" y="-264.5" font-family="Inter" font-size="10.00">+ attendees : int</text>
+<text text-anchor="start" x="2.5" y="-251.5" font-family="Inter" font-size="10.00">+ createdAt : LocalDateTime</text>
+<text text-anchor="start" x="2.5" y="-238.5" font-family="Inter" font-size="10.00">+ changeStart : LocalDateTime</text>
+<text text-anchor="start" x="2.5" y="-225.5" font-family="Inter" font-size="10.00">+ changeEnd : LocalDateTime</text>
+<text text-anchor="start" x="2.5" y="-212.5" font-family="Inter" font-size="10.00">+ checkedInAt : LocalDateTime</text>
+<text text-anchor="start" x="2.5" y="-199.5" font-family="Inter" font-size="10.00">+ steps : Deque&lt;String&gt;</text>
+<text text-anchor="start" x="2.5" y="-186.5" font-family="Inter" font-size="10.00">+ history : List&lt;String&gt;</text>
+<text text-anchor="start" x="2.5" y="-173.5" font-family="Inter" font-size="10.00">&#45; state : ReservationState</text>
+<text text-anchor="start" x="2.5" y="-160.5" font-family="Inter" font-size="10.00">+ state() : ReservationState</text>
+<text text-anchor="start" x="2.5" y="-147.5" font-family="Inter" font-size="10.00">+ setState(next : ReservationState) : void</text>
+<text text-anchor="start" x="2.5" y="-134.5" font-family="Inter" font-size="10.00">+ blocksSlot() : boolean</text>
+<text text-anchor="start" x="2.5" y="-121.5" font-family="Inter" font-size="10.00">+ overlaps(from : LocalDateTime, to : LocalDateTime) : boolean</text>
+<text text-anchor="start" x="2.5" y="-108.5" font-family="Inter" font-size="10.00">+ requestChange(from : LocalDateTime, to : LocalDateTime) : void</text>
+<text text-anchor="start" x="2.5" y="-95.5" font-family="Inter" font-size="10.00">+ proposeChange(from : LocalDateTime, to : LocalDateTime) : void</text>
+<text text-anchor="start" x="2.5" y="-82.5" font-family="Inter" font-size="10.00">+ applyChange() : void</text>
+<text text-anchor="start" x="2.5" y="-69.5" font-family="Inter" font-size="10.00">+ discardChange() : void</text>
+<text text-anchor="start" x="2.5" y="-56.5" font-family="Inter" font-size="10.00">+ approve() : void</text>
+<text text-anchor="start" x="2.5" y="-43.5" font-family="Inter" font-size="10.00">+ reject() : void</text>
+<text text-anchor="start" x="2.5" y="-30.5" font-family="Inter" font-size="10.00">+ cancel() : void</text>
+<text text-anchor="start" x="2.5" y="-17.5" font-family="Inter" font-size="10.00">+ checkIn() : void</text>
+<text text-anchor="start" x="2.5" y="-4.5" font-family="Inter" font-size="10.00">+ markNoShow() : void</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="0.5,-364.5 0.5,-364.5 323.5,-364.5 323.5,-364.5 0.5,-364.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="0.5,-169.5 0.5,-169.5 323.5,-169.5 323.5,-169.5 0.5,-169.5"/>
+<polygon fill="none" stroke="#2b3645" points="0,0 0,-403 323,-403 323,0 0,0"/>
+</g>
+<g id="node3" class="node">
+<title>ApprovalHandler</title>
+<polygon fill="#fdebc8" stroke="transparent" points="283.5,-577.5 283.5,-614.5 608.5,-614.5 608.5,-577.5 283.5,-577.5"/>
+<text text-anchor="start" x="386.5" y="-597.3" font-family="Inter" font-weight="bold" font-style="italic" font-size="14.00">ApprovalHandler</text>
+<text text-anchor="start" x="376.5" y="-587.3" font-family="Inter" font-size="9.00" fill="#96580a">Handler (Chain of Responsibility)</text>
+<text text-anchor="start" x="284.5" y="-568.5" font-family="Inter" font-size="10.00">&#45; next : ApprovalHandler</text>
+<text text-anchor="start" x="284.5" y="-555.5" font-family="Inter" font-size="10.00">+ then(handler : ApprovalHandler) : ApprovalHandler</text>
+<text text-anchor="start" x="284.5" y="-542.5" font-family="Inter" font-size="10.00">+ handle(r : Reservation, approver : User, approve : boolean) : String</text>
+<text text-anchor="start" x="284.5" y="-529.5" font-family="Inter" font-size="10.00">+ canHandleNow(r : Reservation, approver : User) : boolean</text>
+<text text-anchor="start" x="284.5" y="-517.5" font-family="Inter" font-style="italic" font-size="10.00"># stepName() : String</text>
+<text text-anchor="start" x="284.5" y="-504.5" font-family="Inter" font-style="italic" font-size="10.00"># canDecide(approver : User) : boolean</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="282.5,-577.5 282.5,-577.5 609.5,-577.5 609.5,-577.5 282.5,-577.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="282.5,-564.5 282.5,-564.5 609.5,-564.5 609.5,-564.5 282.5,-564.5"/>
+<polygon fill="none" stroke="#2b3645" points="282,-499 282,-616 609,-616 609,-499 282,-499"/>
+</g>
+<g id="edge4" class="edge">
+<title>ApprovalHandler&#45;&gt;Reservation</title>
+<path fill="none" stroke="#2b3645" stroke-dasharray="5,2" d="M399.24,-498.84C379.22,-473.88 354.45,-443.01 328.53,-410.7"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="322.63,-403.34 331.42,-407.83 325.44,-406.85 328.26,-410.36 328.26,-410.36 328.26,-410.36 325.44,-406.85 325.1,-412.9 322.63,-403.34 322.63,-403.34"/>
+<text text-anchor="middle" x="382.5" y="-442" font-family="Inter" font-size="10.00">«approves»</text>
+</g>
+<g id="edge3" class="edge">
+<title>ApprovalHandler&#45;&gt;ApprovalHandler</title>
+<path fill="none" stroke="#2b3645" d="M609.17,-576.45C632.97,-573.44 649,-567.12 649,-557.5 649,-549.15 636.94,-543.29 618.22,-539.92"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="609.17,-538.55 618.68,-535.9 613.62,-539.23 618.07,-539.9 618.07,-539.9 618.07,-539.9 613.62,-539.23 617.46,-543.91 609.17,-538.55 609.17,-538.55"/>
+<text text-anchor="middle" x="659.5" y="-555" font-family="Inter" font-size="10.00">next</text>
+<text text-anchor="middle" x="624.52" y="-531.54" font-family="Inter" font-size="10.00">0..1</text>
+<text text-anchor="middle" x="622.55" y="-565.17" font-family="Inter" font-size="10.00">1</text>
+</g>
+<g id="node4" class="node">
+<title>SafetyReviewHandler</title>
+<polygon fill="#fdebc8" stroke="transparent" points="364.5,-206.5 364.5,-243.5 527.5,-243.5 527.5,-206.5 364.5,-206.5"/>
+<text text-anchor="start" x="371.5" y="-226.3" font-family="Inter" font-weight="bold" font-size="14.00">SafetyReviewHandler</text>
+<text text-anchor="start" x="409.5" y="-216.3" font-family="Inter" font-size="9.00" fill="#96580a">ConcreteHandler</text>
+<text text-anchor="start" x="367.5" y="-192.3" font-family="Inter" font-size="14.00"> </text>
+<text text-anchor="start" x="365.5" y="-176.5" font-family="Inter" font-size="10.00"># stepName() : String</text>
+<text text-anchor="start" x="365.5" y="-163.5" font-family="Inter" font-size="10.00"># canDecide(u : User) : boolean</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="363.5,-206.5 363.5,-206.5 528.5,-206.5 528.5,-206.5 363.5,-206.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="363.5,-185.5 363.5,-185.5 528.5,-185.5 528.5,-185.5 363.5,-185.5"/>
+<polygon fill="none" stroke="#2b3645" points="363,-158.5 363,-244.5 528,-244.5 528,-158.5 363,-158.5"/>
+</g>
+<g id="edge1" class="edge">
+<title>ApprovalHandler&#45;&gt;SafetyReviewHandler</title>
+<path fill="none" stroke="#2b3645" d="M445.5,-489.82C445.5,-417.8 445.5,-305.24 445.5,-244.59"/>
+<polygon fill="none" stroke="#2b3645" points="442.35,-489.84 445.5,-498.84 448.65,-489.84 442.35,-489.84"/>
+</g>
+<g id="node5" class="node">
+<title>AdminHandler</title>
+<polygon fill="#fdebc8" stroke="transparent" points="569.5,-206.5 569.5,-243.5 723.5,-243.5 723.5,-206.5 569.5,-206.5"/>
+<text text-anchor="start" x="596.5" y="-226.3" font-family="Inter" font-weight="bold" font-size="14.00">AdminHandler</text>
+<text text-anchor="start" x="610" y="-216.3" font-family="Inter" font-size="9.00" fill="#96580a">ConcreteHandler</text>
+<text text-anchor="start" x="572.5" y="-192.3" font-family="Inter" font-size="14.00"> </text>
+<text text-anchor="start" x="570.5" y="-176.5" font-family="Inter" font-size="10.00"># stepName() : String</text>
+<text text-anchor="start" x="570.5" y="-163.5" font-family="Inter" font-size="10.00"># canDecide(u : User) : boolean</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="568.5,-206.5 568.5,-206.5 724.5,-206.5 724.5,-206.5 568.5,-206.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="568.5,-185.5 568.5,-185.5 724.5,-185.5 724.5,-185.5 568.5,-185.5"/>
+<polygon fill="none" stroke="#2b3645" points="568.5,-158.5 568.5,-244.5 724.5,-244.5 724.5,-158.5 568.5,-158.5"/>
+</g>
+<g id="edge2" class="edge">
+<title>ApprovalHandler&#45;&gt;AdminHandler</title>
+<path fill="none" stroke="#2b3645" d="M491.37,-491.48C509.63,-464.59 530.35,-432.78 547.5,-403 578.11,-349.85 608.65,-285.93 627.54,-244.78"/>
+<polygon fill="none" stroke="#2b3645" points="488.75,-489.72 486.28,-498.93 493.96,-493.27 488.75,-489.72"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="1750pt" height="738pt"
+ viewBox="0.00 0.00 1749.60 737.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 708.8)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-28.8,28.8 -28.8,-708.8 1720.8,-708.8 1720.8,28.8 -28.8,28.8"/>
+<text text-anchor="start" x="669" y="-656.2" font-family="Inter" font-weight="bold" font-size="26.00">Factory Method (creational)</text>
+<g id="node1" class="node">
+<title>ResourceType</title>
+<polygon fill="#e8edf3" stroke="transparent" points="1531,-65.5 1531,-103.5 1642,-103.5 1642,-65.5 1531,-65.5"/>
+<text text-anchor="start" x="1550.5" y="-89.5" font-family="Inter" font-size="10.00">«enumeration»</text>
+<text text-anchor="start" x="1538" y="-76.3" font-family="Inter" font-weight="bold" font-size="14.00">ResourceType</text>
+<text text-anchor="start" x="1532" y="-56.5" font-family="Inter" font-size="10.00">ROOM</text>
+<text text-anchor="start" x="1532" y="-43.5" font-family="Inter" font-size="10.00">LAB</text>
+<text text-anchor="start" x="1532" y="-30.5" font-family="Inter" font-size="10.00">MEETING</text>
+<text text-anchor="start" x="1532" y="-17.5" font-family="Inter" font-size="10.00">EQUIPMENT</text>
+<text text-anchor="start" x="1532" y="-4.5" font-family="Inter" font-size="10.00">+ label : String</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="1530,-65.5 1530,-65.5 1643,-65.5 1643,-65.5 1530,-65.5"/>
+<polygon fill="none" stroke="#2b3645" points="1529.5,0 1529.5,-105 1642.5,-105 1642.5,0 1529.5,0"/>
+</g>
+<g id="node2" class="node">
+<title>ResourceFactory</title>
+<polygon fill="#dbe9fb" stroke="transparent" points="676,-604.5 676,-641.5 1134,-641.5 1134,-604.5 676,-604.5"/>
+<text text-anchor="start" x="846.5" y="-624.3" font-family="Inter" font-weight="bold" font-style="italic" font-size="14.00">ResourceFactory</text>
+<text text-anchor="start" x="850.5" y="-614.3" font-family="Inter" font-size="9.00" fill="#0b5cab">Creator (Factory Method)</text>
+<text text-anchor="start" x="679" y="-590.3" font-family="Inter" font-size="14.00"> </text>
+<text text-anchor="start" x="677" y="-574.5" font-family="Inter" font-size="10.00">+ create(id, name, capacity, features, accessible, owner, open, close, training, roles) : Resource</text>
+<text text-anchor="start" x="677" y="-562.5" font-family="Inter" font-style="italic" font-size="10.00"># createResource(id : String, name : String, capacity : int) : Resource</text>
+<text text-anchor="start" x="677" y="-549.5" font-family="Inter" text-decoration="underline" font-size="10.00">+ forType(type : ResourceType) : ResourceFactory</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="675,-604.5 675,-604.5 1135,-604.5 1135,-604.5 675,-604.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="675,-583.5 675,-583.5 1135,-583.5 1135,-583.5 675,-583.5"/>
+<polygon fill="none" stroke="#2b3645" points="675,-544 675,-643 1135,-643 1135,-544 675,-544"/>
+</g>
+<g id="node3" class="node">
+<title>RoomFactory</title>
+<polygon fill="#dbe9fb" stroke="transparent" points="1,-322.5 1,-359.5 329,-359.5 329,-322.5 1,-322.5"/>
+<text text-anchor="start" x="119.5" y="-342.3" font-family="Inter" font-weight="bold" font-size="14.00">RoomFactory</text>
+<text text-anchor="start" x="129" y="-332.3" font-family="Inter" font-size="9.00" fill="#0b5cab">ConcreteCreator</text>
+<text text-anchor="start" x="4" y="-308.3" font-family="Inter" font-size="14.00"> </text>
+<text text-anchor="start" x="2" y="-292.5" font-family="Inter" font-size="10.00"># createResource(id : String, name : String, capacity : int) : Resource</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="0,-322.5 0,-322.5 330,-322.5 330,-322.5 0,-322.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="0,-301.5 0,-301.5 330,-301.5 330,-301.5 0,-301.5"/>
+<polygon fill="none" stroke="#2b3645" points="0,-288 0,-361 330,-361 330,-288 0,-288"/>
+</g>
+<g id="edge1" class="edge">
+<title>ResourceFactory&#45;&gt;RoomFactory</title>
+<path fill="none" stroke="#2b3645" d="M665.67,-557.47C565.13,-537.31 448.84,-506.62 350,-461 294.69,-435.47 239.42,-392.06 203.89,-361.26"/>
+<polygon fill="none" stroke="#2b3645" points="665.28,-560.61 674.73,-559.27 666.51,-554.43 665.28,-560.61"/>
+</g>
+<g id="node4" class="node">
+<title>LabFactory</title>
+<polygon fill="#dbe9fb" stroke="transparent" points="371,-322.5 371,-359.5 699,-359.5 699,-322.5 371,-322.5"/>
+<text text-anchor="start" x="495.5" y="-342.3" font-family="Inter" font-weight="bold" font-size="14.00">LabFactory</text>
+<text text-anchor="start" x="499" y="-332.3" font-family="Inter" font-size="9.00" fill="#0b5cab">ConcreteCreator</text>
+<text text-anchor="start" x="374" y="-308.3" font-family="Inter" font-size="14.00"> </text>
+<text text-anchor="start" x="372" y="-292.5" font-family="Inter" font-size="10.00"># createResource(id : String, name : String, capacity : int) : Resource</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="370,-322.5 370,-322.5 700,-322.5 700,-322.5 370,-322.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="370,-301.5 370,-301.5 700,-301.5 700,-301.5 370,-301.5"/>
+<polygon fill="none" stroke="#2b3645" points="370,-288 370,-361 700,-361 700,-288 370,-288"/>
+</g>
+<g id="edge2" class="edge">
+<title>ResourceFactory&#45;&gt;LabFactory</title>
+<path fill="none" stroke="#2b3645" d="M828.41,-538.42C795.03,-514.77 755.5,-486.62 720,-461 673.35,-427.34 620.42,-388.51 583.16,-361.07"/>
+<polygon fill="none" stroke="#2b3645" points="826.7,-541.08 835.87,-543.71 830.35,-535.94 826.7,-541.08"/>
+</g>
+<g id="node5" class="node">
+<title>MeetingSpaceFactory</title>
+<polygon fill="#dbe9fb" stroke="transparent" points="741,-322.5 741,-359.5 1069,-359.5 1069,-322.5 741,-322.5"/>
+<text text-anchor="start" x="829" y="-342.3" font-family="Inter" font-weight="bold" font-size="14.00">MeetingSpaceFactory</text>
+<text text-anchor="start" x="869" y="-332.3" font-family="Inter" font-size="9.00" fill="#0b5cab">ConcreteCreator</text>
+<text text-anchor="start" x="744" y="-308.3" font-family="Inter" font-size="14.00"> </text>
+<text text-anchor="start" x="742" y="-292.5" font-family="Inter" font-size="10.00"># createResource(id : String, name : String, capacity : int) : Resource</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="740,-322.5 740,-322.5 1070,-322.5 1070,-322.5 740,-322.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="740,-301.5 740,-301.5 1070,-301.5 1070,-301.5 740,-301.5"/>
+<polygon fill="none" stroke="#2b3645" points="740,-288 740,-361 1070,-361 1070,-288 740,-288"/>
+</g>
+<g id="edge3" class="edge">
+<title>ResourceFactory&#45;&gt;MeetingSpaceFactory</title>
+<path fill="none" stroke="#2b3645" d="M905,-534.59C905,-481.75 905,-405.36 905,-361.03"/>
+<polygon fill="none" stroke="#2b3645" points="901.85,-534.84 905,-543.84 908.15,-534.84 901.85,-534.84"/>
+</g>
+<g id="node6" class="node">
+<title>EquipmentFactory</title>
+<polygon fill="#dbe9fb" stroke="transparent" points="1111,-322.5 1111,-359.5 1439,-359.5 1439,-322.5 1111,-322.5"/>
+<text text-anchor="start" x="1211.5" y="-342.3" font-family="Inter" font-weight="bold" font-size="14.00">EquipmentFactory</text>
+<text text-anchor="start" x="1239" y="-332.3" font-family="Inter" font-size="9.00" fill="#0b5cab">ConcreteCreator</text>
+<text text-anchor="start" x="1114" y="-308.3" font-family="Inter" font-size="14.00"> </text>
+<text text-anchor="start" x="1112" y="-292.5" font-family="Inter" font-size="10.00"># createResource(id : String, name : String, capacity : int) : Resource</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="1110,-322.5 1110,-322.5 1440,-322.5 1440,-322.5 1110,-322.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1110,-301.5 1110,-301.5 1440,-301.5 1440,-301.5 1110,-301.5"/>
+<polygon fill="none" stroke="#2b3645" points="1110,-288 1110,-361 1440,-361 1440,-288 1110,-288"/>
+</g>
+<g id="edge4" class="edge">
+<title>ResourceFactory&#45;&gt;EquipmentFactory</title>
+<path fill="none" stroke="#2b3645" d="M981.59,-538.42C1014.97,-514.77 1054.5,-486.62 1090,-461 1136.65,-427.34 1189.58,-388.51 1226.84,-361.07"/>
+<polygon fill="none" stroke="#2b3645" points="979.65,-535.94 974.13,-543.71 983.3,-541.08 979.65,-535.94"/>
+</g>
+<g id="node7" class="node">
+<title>Resource</title>
+<polygon fill="#d8f1ee" stroke="transparent" points="1481,-422.5 1481,-459.5 1691,-459.5 1691,-422.5 1481,-422.5"/>
+<text text-anchor="start" x="1554" y="-442.3" font-family="Inter" font-weight="bold" font-size="14.00">Resource</text>
+<text text-anchor="start" x="1576.5" y="-432.3" font-family="Inter" font-size="9.00" fill="#0d6b63">Leaf</text>
+<text text-anchor="start" x="1482" y="-413.5" font-family="Inter" font-size="10.00">+ type : ResourceType</text>
+<text text-anchor="start" x="1482" y="-400.5" font-family="Inter" font-size="10.00">+ capacity : int</text>
+<text text-anchor="start" x="1482" y="-387.5" font-family="Inter" font-size="10.00">+ features : List&lt;String&gt;</text>
+<text text-anchor="start" x="1482" y="-374.5" font-family="Inter" font-size="10.00">+ accessible : boolean</text>
+<text text-anchor="start" x="1482" y="-361.5" font-family="Inter" font-size="10.00">+ owner : String</text>
+<text text-anchor="start" x="1482" y="-348.5" font-family="Inter" font-size="10.00">+ building : String</text>
+<text text-anchor="start" x="1482" y="-335.5" font-family="Inter" font-size="10.00">+ requiredTraining : String</text>
+<text text-anchor="start" x="1482" y="-322.5" font-family="Inter" font-size="10.00">+ openHour : int</text>
+<text text-anchor="start" x="1482" y="-309.5" font-family="Inter" font-size="10.00">+ closeHour : int</text>
+<text text-anchor="start" x="1482" y="-296.5" font-family="Inter" font-size="10.00">+ checkInOpens : int</text>
+<text text-anchor="start" x="1482" y="-283.5" font-family="Inter" font-size="10.00">+ noShowGrace : int</text>
+<text text-anchor="start" x="1482" y="-270.5" font-family="Inter" font-size="10.00">+ calendarSync : boolean</text>
+<text text-anchor="start" x="1482" y="-257.5" font-family="Inter" font-size="10.00">+ allowedRoles : Set&lt;Role&gt;</text>
+<text text-anchor="start" x="1482" y="-244.5" font-family="Inter" font-size="10.00">+ approval : ApprovalStrategy</text>
+<text text-anchor="start" x="1482" y="-231.5" font-family="Inter" font-size="10.00">+ maintenance : List&lt;MaintenanceWindow&gt;</text>
+<text text-anchor="start" x="1482" y="-218.5" font-family="Inter" font-size="10.00">+ leaves() : List&lt;Resource&gt;</text>
+<text text-anchor="start" x="1482" y="-205.5" font-family="Inter" font-size="10.00">+ totalCapacity() : int</text>
+<text text-anchor="start" x="1482" y="-192.5" font-family="Inter" font-size="10.00">+ toTree() : Map&lt;String, Object&gt;</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="1480,-422.5 1480,-422.5 1692,-422.5 1692,-422.5 1480,-422.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1480,-227.5 1480,-227.5 1692,-227.5 1692,-227.5 1480,-227.5"/>
+<polygon fill="none" stroke="#2b3645" points="1480,-188 1480,-461 1692,-461 1692,-188 1480,-188"/>
+</g>
+<g id="edge6" class="edge">
+<title>ResourceFactory&#45;&gt;Resource</title>
+<path fill="none" stroke="#2b3645" stroke-dasharray="5,2" d="M1135.07,-568.91C1239.59,-550.65 1361.59,-518.29 1460,-461 1464.25,-458.53 1468.44,-455.86 1472.57,-453.04"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1479.93,-447.8 1474.95,-456.32 1476.26,-450.41 1472.6,-453.02 1472.6,-453.02 1472.6,-453.02 1476.26,-450.41 1470.25,-449.72 1479.93,-447.8 1479.93,-447.8"/>
+<text text-anchor="middle" x="1401" y="-500" font-family="Inter" font-size="10.00">«creates»</text>
+</g>
+<g id="edge5" class="edge">
+<title>Resource&#45;&gt;ResourceType</title>
+<path fill="none" stroke="#2b3645" d="M1586,-187.71C1586,-161.97 1586,-136.27 1586,-114.35"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1586,-105.2 1590.05,-114.2 1586,-109.7 1586,-114.2 1586,-114.2 1586,-114.2 1586,-109.7 1581.95,-114.2 1586,-105.2 1586,-105.2"/>
+<text text-anchor="middle" x="1597" y="-144" font-family="Inter" font-size="10.00">type</text>
+<text text-anchor="middle" x="1592.76" y="-117.2" font-family="Inter" font-size="10.00">1</text>
+<text text-anchor="middle" x="1579.24" y="-170.71" font-family="Inter" font-size="10.00">*</text>
+</g>
+</g>
+</svg>

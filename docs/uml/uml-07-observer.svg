@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="916pt" height="1077pt"
+ viewBox="0.00 0.00 915.60 1076.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 1047.8)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-28.8,28.8 -28.8,-1047.8 886.8,-1047.8 886.8,28.8 -28.8,28.8"/>
+<text text-anchor="start" x="288.5" y="-995.2" font-family="Inter" font-weight="bold" font-size="26.00">Observer (behavioral)</text>
+<g id="node1" class="node">
+<title>WaitlistEntry</title>
+<polygon fill="#e8edf3" stroke="transparent" points="171.5,-126 171.5,-155 304.5,-155 304.5,-126 171.5,-126"/>
+<text text-anchor="start" x="194" y="-137.8" font-family="Inter" font-weight="bold" font-size="14.00">WaitlistEntry</text>
+<text text-anchor="start" x="172.5" y="-117" font-family="Inter" font-size="10.00">+ id : String</text>
+<text text-anchor="start" x="172.5" y="-104" font-family="Inter" font-size="10.00">+ userId : String</text>
+<text text-anchor="start" x="172.5" y="-91" font-family="Inter" font-size="10.00">+ resourceId : String</text>
+<text text-anchor="start" x="172.5" y="-78" font-family="Inter" font-size="10.00">+ start : LocalDateTime</text>
+<text text-anchor="start" x="172.5" y="-65" font-family="Inter" font-size="10.00">+ end : LocalDateTime</text>
+<text text-anchor="start" x="172.5" y="-52" font-family="Inter" font-size="10.00">+ joinedAt : LocalDateTime</text>
+<text text-anchor="start" x="172.5" y="-39" font-family="Inter" font-size="10.00">+ notified : boolean</text>
+<text text-anchor="start" x="172.5" y="-26" font-family="Inter" font-size="10.00">+ holdUntil : LocalDateTime</text>
+<text text-anchor="start" x="174.5" y="-7.8" font-family="Inter" font-size="14.00"> </text>
+<polygon fill="#2b3645" stroke="#2b3645" points="170.5,-126 170.5,-126 305.5,-126 305.5,-126 170.5,-126"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="170.5,-22 170.5,-22 305.5,-22 305.5,-22 170.5,-22"/>
+<polygon fill="none" stroke="#2b3645" points="170,0 170,-156 305,-156 305,0 170,0"/>
+</g>
+<g id="node2" class="node">
+<title>CampusData</title>
+<polygon fill="#e8edf3" stroke="transparent" points="293.5,-435 293.5,-464 520.5,-464 520.5,-435 293.5,-435"/>
+<text text-anchor="start" x="362.5" y="-446.8" font-family="Inter" font-weight="bold" font-size="14.00">CampusData</text>
+<text text-anchor="start" x="294.5" y="-426" font-family="Inter" font-size="10.00">+ users : Map&lt;String, User&gt;</text>
+<text text-anchor="start" x="294.5" y="-413" font-family="Inter" font-size="10.00">+ root : Group</text>
+<text text-anchor="start" x="294.5" y="-400" font-family="Inter" font-size="10.00">+ reservations : List&lt;Reservation&gt;</text>
+<text text-anchor="start" x="294.5" y="-387" font-family="Inter" font-size="10.00">+ waitlist : List&lt;WaitlistEntry&gt;</text>
+<text text-anchor="start" x="294.5" y="-374" font-family="Inter" font-size="10.00">+ notifications : List&lt;Notification&gt;</text>
+<text text-anchor="start" x="294.5" y="-361" font-family="Inter" font-size="10.00">+ externalEvents : List&lt;CalendarEvent&gt;</text>
+<text text-anchor="start" x="294.5" y="-348" font-family="Inter" font-size="10.00">+ activity : List&lt;String&gt;</text>
+<text text-anchor="start" x="294.5" y="-335" font-family="Inter" font-size="10.00">&#45; clock : LocalDateTime</text>
+<text text-anchor="start" x="294.5" y="-322" font-family="Inter" font-size="10.00">+ now() : LocalDateTime</text>
+<text text-anchor="start" x="294.5" y="-309" font-family="Inter" font-size="10.00">+ setNow(time : LocalDateTime) : void</text>
+<text text-anchor="start" x="294.5" y="-296" font-family="Inter" font-size="10.00">+ user(id : String) : User</text>
+<text text-anchor="start" x="294.5" y="-283" font-family="Inter" font-size="10.00">+ resource(id : String) : Resource</text>
+<text text-anchor="start" x="294.5" y="-270" font-family="Inter" font-size="10.00">+ nextId(prefix : String) : String</text>
+<text text-anchor="start" x="294.5" y="-257" font-family="Inter" font-size="10.00">+ notify(userId : String, message : String) : void</text>
+<text text-anchor="start" x="294.5" y="-244" font-family="Inter" font-size="10.00">+ log(line : String) : void</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="292.5,-435 292.5,-435 521.5,-435 521.5,-435 292.5,-435"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="292.5,-331 292.5,-331 521.5,-331 521.5,-331 292.5,-331"/>
+<polygon fill="none" stroke="#2b3645" points="292,-239 292,-465 521,-465 521,-239 292,-239"/>
+</g>
+<g id="edge3" class="edge">
+<title>CampusData&#45;&gt;WaitlistEntry</title>
+<path fill="none" stroke="#2b3645" d="M330.89,-229.3C317.18,-207.25 303.16,-184.68 290.29,-163.96"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="331.09,-229.62 336.99,-232.31 336.79,-238.8 330.88,-236.11 331.09,-229.62"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="285.42,-156.12 293.61,-161.63 287.79,-159.94 290.17,-163.76 290.17,-163.76 290.17,-163.76 287.79,-159.94 286.73,-165.9 285.42,-156.12 285.42,-156.12"/>
+<text text-anchor="middle" x="328.5" y="-195" font-family="Inter" font-size="10.00">waitlist</text>
+<text text-anchor="middle" x="298.81" y="-162.37" font-family="Inter" font-size="10.00">0..*</text>
+<text text-anchor="middle" x="323.39" y="-227.55" font-family="Inter" font-size="10.00">1</text>
+</g>
+<g id="node3" class="node">
+<title>SlotObserver</title>
+<polygon fill="#fdebc8" stroke="transparent" points="223.5,-759.5 223.5,-806.5 634.5,-806.5 634.5,-759.5 223.5,-759.5"/>
+<text text-anchor="start" x="401.5" y="-792.5" font-family="Inter" font-size="10.00">«interface»</text>
+<text text-anchor="start" x="355" y="-779.3" font-family="Inter" font-weight="bold" font-size="14.00">SlotRelease.Observer</text>
+<text text-anchor="start" x="409" y="-769.3" font-family="Inter" font-size="9.00" fill="#96580a">Observer</text>
+<text text-anchor="start" x="226.5" y="-745.3" font-family="Inter" font-size="14.00"> </text>
+<text text-anchor="start" x="224.5" y="-730.5" font-family="Inter" font-style="italic" font-size="10.00">+ slotReleased(resource : Resource, from : LocalDateTime, to : LocalDateTime) : void</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="222.5,-759.5 222.5,-759.5 635.5,-759.5 635.5,-759.5 222.5,-759.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="222.5,-738.5 222.5,-738.5 635.5,-738.5 635.5,-738.5 222.5,-738.5"/>
+<polygon fill="none" stroke="#2b3645" points="222,-725 222,-808 635,-808 635,-725 222,-725"/>
+</g>
+<g id="node5" class="node">
+<title>WaitlistObserver</title>
+<polygon fill="#fdebc8" stroke="transparent" points="1.5,-614 1.5,-651 408.5,-651 408.5,-614 1.5,-614"/>
+<text text-anchor="start" x="147.5" y="-633.8" font-family="Inter" font-weight="bold" font-size="14.00">WaitlistObserver</text>
+<text text-anchor="start" x="165.5" y="-623.8" font-family="Inter" font-size="9.00" fill="#96580a">ConcreteObserver</text>
+<text text-anchor="start" x="2.5" y="-606" font-family="Inter" text-decoration="underline" font-size="10.00">+ HOLD_MINUTES : int</text>
+<text text-anchor="start" x="2.5" y="-592" font-family="Inter" font-size="10.00">&#45; data : CampusData</text>
+<text text-anchor="start" x="2.5" y="-579" font-family="Inter" font-size="10.00">+ slotReleased(resource : Resource, from : LocalDateTime, to : LocalDateTime) : void</text>
+<text text-anchor="start" x="2.5" y="-566" font-family="Inter" font-size="10.00">+ expireHolds(subject : Subject) : void</text>
+<text text-anchor="start" x="2.5" y="-553" font-family="Inter" font-size="10.00">&#45; slotIsFree(e : WaitlistEntry) : boolean</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="0.5,-614 0.5,-614 409.5,-614 409.5,-614 0.5,-614"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="0.5,-588 0.5,-588 409.5,-588 409.5,-588 0.5,-588"/>
+<polygon fill="none" stroke="#2b3645" points="0,-548 0,-652 409,-652 409,-548 0,-548"/>
+</g>
+<g id="edge1" class="edge">
+<title>SlotObserver&#45;&gt;WaitlistObserver</title>
+<path fill="none" stroke="#2b3645" stroke-dasharray="5,2" d="M365.62,-719.33C337.13,-698.4 303.34,-673.59 274.08,-652.1"/>
+<polygon fill="none" stroke="#2b3645" points="364.01,-722.05 373.13,-724.84 367.74,-716.97 364.01,-722.05"/>
+</g>
+<g id="node6" class="node">
+<title>ActivityLogObserver</title>
+<polygon fill="#fdebc8" stroke="transparent" points="450.5,-594 450.5,-631 857.5,-631 857.5,-594 450.5,-594"/>
+<text text-anchor="start" x="582.5" y="-613.8" font-family="Inter" font-weight="bold" font-size="14.00">ActivityLogObserver</text>
+<text text-anchor="start" x="614.5" y="-603.8" font-family="Inter" font-size="9.00" fill="#96580a">ConcreteObserver</text>
+<text text-anchor="start" x="451.5" y="-585" font-family="Inter" font-size="10.00">&#45; data : CampusData</text>
+<text text-anchor="start" x="451.5" y="-572" font-family="Inter" font-size="10.00">+ slotReleased(resource : Resource, from : LocalDateTime, to : LocalDateTime) : void</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="449.5,-594 449.5,-594 858.5,-594 858.5,-594 449.5,-594"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="449.5,-581 449.5,-581 858.5,-581 858.5,-581 449.5,-581"/>
+<polygon fill="none" stroke="#2b3645" points="449,-567.5 449,-632.5 858,-632.5 858,-567.5 449,-567.5"/>
+</g>
+<g id="edge2" class="edge">
+<title>SlotObserver&#45;&gt;ActivityLogObserver</title>
+<path fill="none" stroke="#2b3645" stroke-dasharray="5,2" d="M491.55,-719.4C529.37,-691.75 576.5,-657.29 610.15,-632.69"/>
+<polygon fill="none" stroke="#2b3645" points="489.52,-716.98 484.12,-724.84 493.24,-722.07 489.52,-716.98"/>
+</g>
+<g id="node4" class="node">
+<title>SlotSubject</title>
+<polygon fill="#fdebc8" stroke="transparent" points="238.5,-943.5 238.5,-980.5 619.5,-980.5 619.5,-943.5 238.5,-943.5"/>
+<text text-anchor="start" x="360.5" y="-963.3" font-family="Inter" font-weight="bold" font-size="14.00">SlotRelease.Subject</text>
+<text text-anchor="start" x="412.5" y="-953.3" font-family="Inter" font-size="9.00" fill="#96580a">Subject</text>
+<text text-anchor="start" x="239.5" y="-934.5" font-family="Inter" font-size="10.00">&#45; observers : List&lt;Observer&gt;</text>
+<text text-anchor="start" x="239.5" y="-921.5" font-family="Inter" font-size="10.00">+ attach(o : Observer) : void</text>
+<text text-anchor="start" x="239.5" y="-908.5" font-family="Inter" font-size="10.00">+ detach(o : Observer) : void</text>
+<text text-anchor="start" x="239.5" y="-895.5" font-family="Inter" font-size="10.00">+ publish(resource : Resource, from : LocalDateTime, to : LocalDateTime) : void</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="237.5,-943.5 237.5,-943.5 620.5,-943.5 620.5,-943.5 237.5,-943.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="237.5,-930.5 237.5,-930.5 620.5,-930.5 620.5,-930.5 237.5,-930.5"/>
+<polygon fill="none" stroke="#2b3645" points="237,-891 237,-982 620,-982 620,-891 237,-891"/>
+</g>
+<g id="edge4" class="edge">
+<title>SlotSubject&#45;&gt;SlotObserver</title>
+<path fill="none" stroke="#2b3645" d="M428.5,-880.07C428.5,-859.84 428.5,-837.1 428.5,-817.38"/>
+<polygon fill="none" stroke="#2b3645" points="428.5,-880.12 432.1,-885.52 428.5,-890.92 424.9,-885.52 428.5,-880.12"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="428.5,-808.26 432.55,-817.26 428.5,-812.76 428.5,-817.26 428.5,-817.26 428.5,-817.26 428.5,-812.76 424.45,-817.26 428.5,-808.26 428.5,-808.26"/>
+<text text-anchor="middle" x="452.5" y="-847" font-family="Inter" font-size="10.00">observers</text>
+<text text-anchor="middle" x="435.26" y="-820.26" font-family="Inter" font-size="10.00">0..*</text>
+<text text-anchor="middle" x="421.74" y="-873.92" font-family="Inter" font-size="10.00">1</text>
+</g>
+<g id="edge7" class="edge">
+<title>WaitlistObserver&#45;&gt;WaitlistEntry</title>
+<path fill="none" stroke="#2b3645" stroke-dasharray="5,2" d="M206.94,-547.7C210.35,-477.85 216.98,-348.91 224.5,-239 226.14,-215.08 228.14,-189.18 230.08,-165.32"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="230.82,-156.28 234.12,-165.58 230.45,-160.77 230.09,-165.25 230.09,-165.25 230.09,-165.25 230.45,-160.77 226.05,-164.92 230.82,-156.28 230.82,-156.28"/>
+<text text-anchor="middle" x="248" y="-349.5" font-family="Inter" font-size="10.00">«notifies»</text>
+</g>
+<g id="edge5" class="edge">
+<title>WaitlistObserver&#45;&gt;CampusData</title>
+<path fill="none" stroke="#2b3645" d="M246.6,-547.73C264.75,-525.63 286.8,-498.77 308.65,-472.16"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="314.51,-465.03 311.92,-474.56 311.65,-468.51 308.79,-471.99 308.79,-471.99 308.79,-471.99 311.65,-468.51 305.66,-469.42 314.51,-465.03 314.51,-465.03"/>
+<text text-anchor="middle" x="291.5" y="-504" font-family="Inter" font-size="10.00">data</text>
+<text text-anchor="middle" x="310.53" y="-478.03" font-family="Inter" font-size="10.00">1</text>
+<text text-anchor="middle" x="250.58" y="-529.73" font-family="Inter" font-size="10.00">*</text>
+</g>
+<g id="edge6" class="edge">
+<title>ActivityLogObserver&#45;&gt;CampusData</title>
+<path fill="none" stroke="#2b3645" d="M621.71,-567.34C597,-542.73 561.06,-506.93 525.6,-471.61"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="518.98,-465.03 528.22,-468.51 522.17,-468.2 525.36,-471.38 525.36,-471.38 525.36,-471.38 522.17,-468.2 522.5,-474.25 518.98,-465.03 518.98,-465.03"/>
+<text text-anchor="middle" x="568.5" y="-504" font-family="Inter" font-size="10.00">data</text>
+<text text-anchor="middle" x="534.03" y="-467.97" font-family="Inter" font-size="10.00">1</text>
+<text text-anchor="middle" x="606.67" y="-559.4" font-family="Inter" font-size="10.00">*</text>
+</g>
+</g>
+</svg>

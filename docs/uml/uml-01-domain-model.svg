@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="1678pt" height="1047pt"
+ viewBox="0.00 0.00 1677.60 1046.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 1017.8)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-28.8,28.8 -28.8,-1017.8 1648.8,-1017.8 1648.8,28.8 -28.8,28.8"/>
+<text text-anchor="start" x="719" y="-965.2" font-family="Inter" font-weight="bold" font-size="26.00">Domain model</text>
+<g id="node1" class="node">
+<title>User</title>
+<polygon fill="#e8edf3" stroke="transparent" points="384.5,-482.5 384.5,-511.5 504.5,-511.5 504.5,-482.5 384.5,-482.5"/>
+<text text-anchor="start" x="428" y="-494.3" font-family="Inter" font-weight="bold" font-size="14.00">User</text>
+<text text-anchor="start" x="385.5" y="-473.5" font-family="Inter" font-size="10.00">+ id : String</text>
+<text text-anchor="start" x="385.5" y="-460.5" font-family="Inter" font-size="10.00">+ username : String</text>
+<text text-anchor="start" x="385.5" y="-447.5" font-family="Inter" font-size="10.00">+ password : String</text>
+<text text-anchor="start" x="385.5" y="-434.5" font-family="Inter" font-size="10.00">+ name : String</text>
+<text text-anchor="start" x="385.5" y="-421.5" font-family="Inter" font-size="10.00">+ role : Role</text>
+<text text-anchor="start" x="385.5" y="-408.5" font-family="Inter" font-size="10.00">+ safetyOfficer : boolean</text>
+<text text-anchor="start" x="385.5" y="-395.5" font-family="Inter" font-size="10.00">+ trainings : Set&lt;String&gt;</text>
+<text text-anchor="start" x="387.5" y="-377.3" font-family="Inter" font-size="14.00"> </text>
+<polygon fill="#2b3645" stroke="#2b3645" points="383.5,-482.5 383.5,-482.5 505.5,-482.5 505.5,-482.5 383.5,-482.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="383.5,-391.5 383.5,-391.5 505.5,-391.5 505.5,-391.5 383.5,-391.5"/>
+<polygon fill="none" stroke="#2b3645" points="383.5,-370 383.5,-513 505.5,-513 505.5,-370 383.5,-370"/>
+</g>
+<g id="node2" class="node">
+<title>Role</title>
+<polygon fill="#e8edf3" stroke="transparent" points="373.5,-117.5 373.5,-155.5 490.5,-155.5 490.5,-117.5 373.5,-117.5"/>
+<text text-anchor="start" x="396" y="-141.5" font-family="Inter" font-size="10.00">«enumeration»</text>
+<text text-anchor="start" x="417" y="-128.3" font-family="Inter" font-weight="bold" font-size="14.00">Role</text>
+<text text-anchor="start" x="374.5" y="-108.5" font-family="Inter" font-size="10.00">STUDENT</text>
+<text text-anchor="start" x="374.5" y="-95.5" font-family="Inter" font-size="10.00">TA</text>
+<text text-anchor="start" x="374.5" y="-82.5" font-family="Inter" font-size="10.00">FACULTY</text>
+<text text-anchor="start" x="374.5" y="-69.5" font-family="Inter" font-size="10.00">STAFF</text>
+<text text-anchor="start" x="374.5" y="-56.5" font-family="Inter" font-size="10.00">ADMIN</text>
+<text text-anchor="start" x="374.5" y="-43.5" font-family="Inter" font-size="10.00">+ label : String</text>
+<text text-anchor="start" x="374.5" y="-30.5" font-family="Inter" font-size="10.00">+ maxHours : int</text>
+<text text-anchor="start" x="374.5" y="-17.5" font-family="Inter" font-size="10.00">+ maxActive : int</text>
+<text text-anchor="start" x="374.5" y="-4.5" font-family="Inter" font-size="10.00">+ maxAdvanceDays : int</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="372.5,-117.5 372.5,-117.5 491.5,-117.5 491.5,-117.5 372.5,-117.5"/>
+<polygon fill="none" stroke="#2b3645" points="372,0 372,-157 491,-157 491,0 372,0"/>
+</g>
+<g id="edge13" class="edge">
+<title>User&#45;&gt;Role</title>
+<path fill="none" stroke="#2b3645" d="M441.95,-369.61C439.85,-311.29 436.86,-228.39 434.62,-166.14"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="434.29,-157.11 438.67,-165.96 434.46,-161.61 434.62,-166.1 434.62,-166.1 434.62,-166.1 434.46,-161.61 430.57,-166.25 434.29,-157.11 434.29,-157.11"/>
+<text text-anchor="middle" x="446" y="-196" font-family="Inter" font-size="10.00">role</text>
+<text text-anchor="middle" x="441.57" y="-168.86" font-family="Inter" font-size="10.00">1</text>
+<text text-anchor="middle" x="434.67" y="-352.86" font-family="Inter" font-size="10.00">*</text>
+</g>
+<g id="node3" class="node">
+<title>ResourceType</title>
+<polygon fill="#e8edf3" stroke="transparent" points="1.5,-91.5 1.5,-129.5 112.5,-129.5 112.5,-91.5 1.5,-91.5"/>
+<text text-anchor="start" x="21" y="-115.5" font-family="Inter" font-size="10.00">«enumeration»</text>
+<text text-anchor="start" x="8.5" y="-102.3" font-family="Inter" font-weight="bold" font-size="14.00">ResourceType</text>
+<text text-anchor="start" x="2.5" y="-82.5" font-family="Inter" font-size="10.00">ROOM</text>
+<text text-anchor="start" x="2.5" y="-69.5" font-family="Inter" font-size="10.00">LAB</text>
+<text text-anchor="start" x="2.5" y="-56.5" font-family="Inter" font-size="10.00">MEETING</text>
+<text text-anchor="start" x="2.5" y="-43.5" font-family="Inter" font-size="10.00">EQUIPMENT</text>
+<text text-anchor="start" x="2.5" y="-30.5" font-family="Inter" font-size="10.00">+ label : String</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="0.5,-91.5 0.5,-91.5 113.5,-91.5 113.5,-91.5 0.5,-91.5"/>
+<polygon fill="none" stroke="#2b3645" points="0,-26 0,-131 113,-131 113,-26 0,-26"/>
+</g>
+<g id="node4" class="node">
+<title>Reservation</title>
+<polygon fill="#e8edf3" stroke="transparent" points="1298.5,-604.5 1298.5,-641.5 1619.5,-641.5 1619.5,-604.5 1298.5,-604.5"/>
+<text text-anchor="start" x="1418" y="-624.3" font-family="Inter" font-weight="bold" font-size="14.00">Reservation</text>
+<text text-anchor="start" x="1426.5" y="-614.3" font-family="Inter" font-size="9.00" fill="#3b4a5c">Context (State)</text>
+<text text-anchor="start" x="1299.5" y="-595.5" font-family="Inter" font-size="10.00">+ id : String</text>
+<text text-anchor="start" x="1299.5" y="-582.5" font-family="Inter" font-size="10.00">+ resourceId : String</text>
+<text text-anchor="start" x="1299.5" y="-569.5" font-family="Inter" font-size="10.00">+ userId : String</text>
+<text text-anchor="start" x="1299.5" y="-556.5" font-family="Inter" font-size="10.00">+ start : LocalDateTime</text>
+<text text-anchor="start" x="1299.5" y="-543.5" font-family="Inter" font-size="10.00">+ end : LocalDateTime</text>
+<text text-anchor="start" x="1299.5" y="-530.5" font-family="Inter" font-size="10.00">+ purpose : String</text>
+<text text-anchor="start" x="1299.5" y="-517.5" font-family="Inter" font-size="10.00">+ note : String</text>
+<text text-anchor="start" x="1299.5" y="-504.5" font-family="Inter" font-size="10.00">+ attendees : int</text>
+<text text-anchor="start" x="1299.5" y="-491.5" font-family="Inter" font-size="10.00">+ createdAt : LocalDateTime</text>
+<text text-anchor="start" x="1299.5" y="-478.5" font-family="Inter" font-size="10.00">+ changeStart : LocalDateTime</text>
+<text text-anchor="start" x="1299.5" y="-465.5" font-family="Inter" font-size="10.00">+ changeEnd : LocalDateTime</text>
+<text text-anchor="start" x="1299.5" y="-452.5" font-family="Inter" font-size="10.00">+ checkedInAt : LocalDateTime</text>
+<text text-anchor="start" x="1299.5" y="-439.5" font-family="Inter" font-size="10.00">+ steps : Deque&lt;String&gt;</text>
+<text text-anchor="start" x="1299.5" y="-426.5" font-family="Inter" font-size="10.00">+ history : List&lt;String&gt;</text>
+<text text-anchor="start" x="1299.5" y="-413.5" font-family="Inter" font-size="10.00">&#45; state : ReservationState</text>
+<text text-anchor="start" x="1299.5" y="-400.5" font-family="Inter" font-size="10.00">+ state() : ReservationState</text>
+<text text-anchor="start" x="1299.5" y="-387.5" font-family="Inter" font-size="10.00">+ setState(next : ReservationState) : void</text>
+<text text-anchor="start" x="1299.5" y="-374.5" font-family="Inter" font-size="10.00">+ blocksSlot() : boolean</text>
+<text text-anchor="start" x="1299.5" y="-361.5" font-family="Inter" font-size="10.00">+ overlaps(from : LocalDateTime, to : LocalDateTime) : boolean</text>
+<text text-anchor="start" x="1299.5" y="-348.5" font-family="Inter" font-size="10.00">+ requestChange(from : LocalDateTime, to : LocalDateTime) : void</text>
+<text text-anchor="start" x="1299.5" y="-335.5" font-family="Inter" font-size="10.00">+ proposeChange(from : LocalDateTime, to : LocalDateTime) : void</text>
+<text text-anchor="start" x="1299.5" y="-322.5" font-family="Inter" font-size="10.00">+ applyChange() : void</text>
+<text text-anchor="start" x="1299.5" y="-309.5" font-family="Inter" font-size="10.00">+ discardChange() : void</text>
+<text text-anchor="start" x="1299.5" y="-296.5" font-family="Inter" font-size="10.00">+ approve() : void</text>
+<text text-anchor="start" x="1299.5" y="-283.5" font-family="Inter" font-size="10.00">+ reject() : void</text>
+<text text-anchor="start" x="1299.5" y="-270.5" font-family="Inter" font-size="10.00">+ cancel() : void</text>
+<text text-anchor="start" x="1299.5" y="-257.5" font-family="Inter" font-size="10.00">+ checkIn() : void</text>
+<text text-anchor="start" x="1299.5" y="-244.5" font-family="Inter" font-size="10.00">+ markNoShow() : void</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="1297.5,-604.5 1297.5,-604.5 1620.5,-604.5 1620.5,-604.5 1297.5,-604.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1297.5,-409.5 1297.5,-409.5 1620.5,-409.5 1620.5,-409.5 1297.5,-409.5"/>
+<polygon fill="none" stroke="#2b3645" points="1297,-240 1297,-643 1620,-643 1620,-240 1297,-240"/>
+</g>
+<g id="node5" class="node">
+<title>BookingRequest</title>
+<polygon fill="#dbe9fb" stroke="transparent" points="285.5,-865 285.5,-912 411.5,-912 411.5,-865 285.5,-865"/>
+<text text-anchor="start" x="326.5" y="-898" font-family="Inter" font-size="10.00">«record»</text>
+<text text-anchor="start" x="292.5" y="-884.8" font-family="Inter" font-weight="bold" font-size="14.00">BookingRequest</text>
+<text text-anchor="start" x="312.5" y="-874.8" font-family="Inter" font-size="9.00" fill="#0b5cab">Product (Builder)</text>
+<text text-anchor="start" x="286.5" y="-856" font-family="Inter" font-size="10.00">user : User</text>
+<text text-anchor="start" x="286.5" y="-843" font-family="Inter" font-size="10.00">resource : Resource</text>
+<text text-anchor="start" x="286.5" y="-830" font-family="Inter" font-size="10.00">start : LocalDateTime</text>
+<text text-anchor="start" x="286.5" y="-817" font-family="Inter" font-size="10.00">end : LocalDateTime</text>
+<text text-anchor="start" x="286.5" y="-804" font-family="Inter" font-size="10.00">purpose : String</text>
+<text text-anchor="start" x="286.5" y="-791" font-family="Inter" font-size="10.00">attendees : int</text>
+<text text-anchor="start" x="288.5" y="-772.8" font-family="Inter" font-size="14.00"> </text>
+<polygon fill="#2b3645" stroke="#2b3645" points="284.5,-865 284.5,-865 412.5,-865 412.5,-865 284.5,-865"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="284.5,-787 284.5,-787 412.5,-787 412.5,-787 284.5,-787"/>
+<polygon fill="none" stroke="#2b3645" points="284.5,-765 284.5,-913 412.5,-913 412.5,-765 284.5,-765"/>
+</g>
+<g id="edge14" class="edge">
+<title>BookingRequest&#45;&gt;User</title>
+<path fill="none" stroke="#2b3645" d="M366.22,-765C382.95,-696.08 407.97,-592.98 425.2,-522.01"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="427.37,-513.08 429.18,-522.78 426.31,-517.45 425.24,-521.83 425.24,-521.83 425.24,-521.83 426.31,-517.45 421.31,-520.87 427.37,-513.08 427.37,-513.08"/>
+<text text-anchor="middle" x="396.5" y="-682" font-family="Inter" font-size="10.00">user</text>
+<text text-anchor="middle" x="430.52" y="-526.27" font-family="Inter" font-size="10.00">1</text>
+<text text-anchor="middle" x="363.07" y="-746.81" font-family="Inter" font-size="10.00">*</text>
+</g>
+<g id="node13" class="node">
+<title>Resource</title>
+<polygon fill="#d8f1ee" stroke="transparent" points="132.5,-539.5 132.5,-576.5 342.5,-576.5 342.5,-539.5 132.5,-539.5"/>
+<text text-anchor="start" x="205.5" y="-559.3" font-family="Inter" font-weight="bold" font-size="14.00">Resource</text>
+<text text-anchor="start" x="228" y="-549.3" font-family="Inter" font-size="9.00" fill="#0d6b63">Leaf</text>
+<text text-anchor="start" x="133.5" y="-530.5" font-family="Inter" font-size="10.00">+ type : ResourceType</text>
+<text text-anchor="start" x="133.5" y="-517.5" font-family="Inter" font-size="10.00">+ capacity : int</text>
+<text text-anchor="start" x="133.5" y="-504.5" font-family="Inter" font-size="10.00">+ features : List&lt;String&gt;</text>
+<text text-anchor="start" x="133.5" y="-491.5" font-family="Inter" font-size="10.00">+ accessible : boolean</text>
+<text text-anchor="start" x="133.5" y="-478.5" font-family="Inter" font-size="10.00">+ owner : String</text>
+<text text-anchor="start" x="133.5" y="-465.5" font-family="Inter" font-size="10.00">+ building : String</text>
+<text text-anchor="start" x="133.5" y="-452.5" font-family="Inter" font-size="10.00">+ requiredTraining : String</text>
+<text text-anchor="start" x="133.5" y="-439.5" font-family="Inter" font-size="10.00">+ openHour : int</text>
+<text text-anchor="start" x="133.5" y="-426.5" font-family="Inter" font-size="10.00">+ closeHour : int</text>
+<text text-anchor="start" x="133.5" y="-413.5" font-family="Inter" font-size="10.00">+ checkInOpens : int</text>
+<text text-anchor="start" x="133.5" y="-400.5" font-family="Inter" font-size="10.00">+ noShowGrace : int</text>
+<text text-anchor="start" x="133.5" y="-387.5" font-family="Inter" font-size="10.00">+ calendarSync : boolean</text>
+<text text-anchor="start" x="133.5" y="-374.5" font-family="Inter" font-size="10.00">+ allowedRoles : Set&lt;Role&gt;</text>
+<text text-anchor="start" x="133.5" y="-361.5" font-family="Inter" font-size="10.00">+ approval : ApprovalStrategy</text>
+<text text-anchor="start" x="133.5" y="-348.5" font-family="Inter" font-size="10.00">+ maintenance : List&lt;MaintenanceWindow&gt;</text>
+<text text-anchor="start" x="133.5" y="-335.5" font-family="Inter" font-size="10.00">+ leaves() : List&lt;Resource&gt;</text>
+<text text-anchor="start" x="133.5" y="-322.5" font-family="Inter" font-size="10.00">+ totalCapacity() : int</text>
+<text text-anchor="start" x="133.5" y="-309.5" font-family="Inter" font-size="10.00">+ toTree() : Map&lt;String, Object&gt;</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="131.5,-539.5 131.5,-539.5 343.5,-539.5 343.5,-539.5 131.5,-539.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="131.5,-344.5 131.5,-344.5 343.5,-344.5 343.5,-344.5 131.5,-344.5"/>
+<polygon fill="none" stroke="#2b3645" points="131.5,-305 131.5,-578 343.5,-578 343.5,-305 131.5,-305"/>
+</g>
+<g id="edge15" class="edge">
+<title>BookingRequest&#45;&gt;Resource</title>
+<path fill="none" stroke="#2b3645" d="M328.01,-765C314.04,-715.22 295.07,-647.61 278.1,-587.16"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="275.61,-578.29 281.94,-585.86 276.83,-582.62 278.04,-586.96 278.04,-586.96 278.04,-586.96 276.83,-582.62 274.14,-588.05 275.61,-578.29 275.61,-578.29"/>
+<text text-anchor="middle" x="328" y="-682" font-family="Inter" font-size="10.00">resource</text>
+<text text-anchor="middle" x="286.04" y="-587.93" font-family="Inter" font-size="10.00">1</text>
+<text text-anchor="middle" x="317.58" y="-750.36" font-family="Inter" font-size="10.00">*</text>
+</g>
+<g id="node6" class="node">
+<title>WaitlistEntry</title>
+<polygon fill="#e8edf3" stroke="transparent" points="809.5,-489.5 809.5,-518.5 942.5,-518.5 942.5,-489.5 809.5,-489.5"/>
+<text text-anchor="start" x="832" y="-501.3" font-family="Inter" font-weight="bold" font-size="14.00">WaitlistEntry</text>
+<text text-anchor="start" x="810.5" y="-480.5" font-family="Inter" font-size="10.00">+ id : String</text>
+<text text-anchor="start" x="810.5" y="-467.5" font-family="Inter" font-size="10.00">+ userId : String</text>
+<text text-anchor="start" x="810.5" y="-454.5" font-family="Inter" font-size="10.00">+ resourceId : String</text>
+<text text-anchor="start" x="810.5" y="-441.5" font-family="Inter" font-size="10.00">+ start : LocalDateTime</text>
+<text text-anchor="start" x="810.5" y="-428.5" font-family="Inter" font-size="10.00">+ end : LocalDateTime</text>
+<text text-anchor="start" x="810.5" y="-415.5" font-family="Inter" font-size="10.00">+ joinedAt : LocalDateTime</text>
+<text text-anchor="start" x="810.5" y="-402.5" font-family="Inter" font-size="10.00">+ notified : boolean</text>
+<text text-anchor="start" x="810.5" y="-389.5" font-family="Inter" font-size="10.00">+ holdUntil : LocalDateTime</text>
+<text text-anchor="start" x="812.5" y="-371.3" font-family="Inter" font-size="14.00"> </text>
+<polygon fill="#2b3645" stroke="#2b3645" points="808.5,-489.5 808.5,-489.5 943.5,-489.5 943.5,-489.5 808.5,-489.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="808.5,-385.5 808.5,-385.5 943.5,-385.5 943.5,-385.5 808.5,-385.5"/>
+<polygon fill="none" stroke="#2b3645" points="808,-363.5 808,-519.5 943,-519.5 943,-363.5 808,-363.5"/>
+</g>
+<g id="node7" class="node">
+<title>Notification</title>
+<polygon fill="#e8edf3" stroke="transparent" points="984.5,-469.5 984.5,-498.5 1096.5,-498.5 1096.5,-469.5 984.5,-469.5"/>
+<text text-anchor="start" x="1000" y="-481.3" font-family="Inter" font-weight="bold" font-size="14.00">Notification</text>
+<text text-anchor="start" x="985.5" y="-460.5" font-family="Inter" font-size="10.00">+ id : String</text>
+<text text-anchor="start" x="985.5" y="-447.5" font-family="Inter" font-size="10.00">+ userId : String</text>
+<text text-anchor="start" x="985.5" y="-434.5" font-family="Inter" font-size="10.00">+ message : String</text>
+<text text-anchor="start" x="985.5" y="-421.5" font-family="Inter" font-size="10.00">+ time : LocalDateTime</text>
+<text text-anchor="start" x="985.5" y="-408.5" font-family="Inter" font-size="10.00">+ read : boolean</text>
+<text text-anchor="start" x="987.5" y="-390.3" font-family="Inter" font-size="14.00"> </text>
+<polygon fill="#2b3645" stroke="#2b3645" points="983.5,-469.5 983.5,-469.5 1097.5,-469.5 1097.5,-469.5 983.5,-469.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="983.5,-404.5 983.5,-404.5 1097.5,-404.5 1097.5,-404.5 983.5,-404.5"/>
+<polygon fill="none" stroke="#2b3645" points="983.5,-383 983.5,-500 1097.5,-500 1097.5,-383 983.5,-383"/>
+</g>
+<g id="node8" class="node">
+<title>CalendarEvent</title>
+<polygon fill="#e8edf3" stroke="transparent" points="1139.5,-465.5 1139.5,-503.5 1256.5,-503.5 1256.5,-465.5 1139.5,-465.5"/>
+<text text-anchor="start" x="1176" y="-489.5" font-family="Inter" font-size="10.00">«record»</text>
+<text text-anchor="start" x="1146.5" y="-476.3" font-family="Inter" font-weight="bold" font-size="14.00">CalendarEvent</text>
+<text text-anchor="start" x="1140.5" y="-456.5" font-family="Inter" font-size="10.00">userId : String</text>
+<text text-anchor="start" x="1140.5" y="-443.5" font-family="Inter" font-size="10.00">title : String</text>
+<text text-anchor="start" x="1140.5" y="-430.5" font-family="Inter" font-size="10.00">start : LocalDateTime</text>
+<text text-anchor="start" x="1140.5" y="-417.5" font-family="Inter" font-size="10.00">end : LocalDateTime</text>
+<text text-anchor="start" x="1140.5" y="-404.5" font-family="Inter" font-size="10.00">source : String</text>
+<text text-anchor="start" x="1142.5" y="-386.3" font-family="Inter" font-size="14.00"> </text>
+<polygon fill="#2b3645" stroke="#2b3645" points="1138.5,-465.5 1138.5,-465.5 1257.5,-465.5 1257.5,-465.5 1138.5,-465.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1138.5,-400.5 1138.5,-400.5 1257.5,-400.5 1257.5,-400.5 1138.5,-400.5"/>
+<polygon fill="none" stroke="#2b3645" points="1138,-378.5 1138,-504.5 1257,-504.5 1257,-378.5 1138,-378.5"/>
+</g>
+<g id="node9" class="node">
+<title>MaintenanceWindow</title>
+<polygon fill="#e8edf3" stroke="transparent" points="154.5,-89.5 154.5,-127.5 314.5,-127.5 314.5,-89.5 154.5,-89.5"/>
+<text text-anchor="start" x="212.5" y="-113.5" font-family="Inter" font-size="10.00">«record»</text>
+<text text-anchor="start" x="161.5" y="-100.3" font-family="Inter" font-weight="bold" font-size="14.00">MaintenanceWindow</text>
+<text text-anchor="start" x="155.5" y="-80.5" font-family="Inter" font-size="10.00">start : LocalDateTime</text>
+<text text-anchor="start" x="155.5" y="-67.5" font-family="Inter" font-size="10.00">end : LocalDateTime</text>
+<text text-anchor="start" x="155.5" y="-54.5" font-family="Inter" font-size="10.00">reason : String</text>
+<text text-anchor="start" x="157.5" y="-36.3" font-family="Inter" font-size="14.00"> </text>
+<polygon fill="#2b3645" stroke="#2b3645" points="153.5,-89.5 153.5,-89.5 315.5,-89.5 315.5,-89.5 153.5,-89.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="153.5,-50.5 153.5,-50.5 315.5,-50.5 315.5,-50.5 153.5,-50.5"/>
+<polygon fill="none" stroke="#2b3645" points="153.5,-28.5 153.5,-128.5 315.5,-128.5 315.5,-28.5 153.5,-28.5"/>
+</g>
+<g id="node10" class="node">
+<title>CampusData</title>
+<polygon fill="#e8edf3" stroke="transparent" points="844.5,-922 844.5,-951 1071.5,-951 1071.5,-922 844.5,-922"/>
+<text text-anchor="start" x="913.5" y="-933.8" font-family="Inter" font-weight="bold" font-size="14.00">CampusData</text>
+<text text-anchor="start" x="845.5" y="-913" font-family="Inter" font-size="10.00">+ users : Map&lt;String, User&gt;</text>
+<text text-anchor="start" x="845.5" y="-900" font-family="Inter" font-size="10.00">+ root : Group</text>
+<text text-anchor="start" x="845.5" y="-887" font-family="Inter" font-size="10.00">+ reservations : List&lt;Reservation&gt;</text>
+<text text-anchor="start" x="845.5" y="-874" font-family="Inter" font-size="10.00">+ waitlist : List&lt;WaitlistEntry&gt;</text>
+<text text-anchor="start" x="845.5" y="-861" font-family="Inter" font-size="10.00">+ notifications : List&lt;Notification&gt;</text>
+<text text-anchor="start" x="845.5" y="-848" font-family="Inter" font-size="10.00">+ externalEvents : List&lt;CalendarEvent&gt;</text>
+<text text-anchor="start" x="845.5" y="-835" font-family="Inter" font-size="10.00">+ activity : List&lt;String&gt;</text>
+<text text-anchor="start" x="845.5" y="-822" font-family="Inter" font-size="10.00">&#45; clock : LocalDateTime</text>
+<text text-anchor="start" x="845.5" y="-809" font-family="Inter" font-size="10.00">+ now() : LocalDateTime</text>
+<text text-anchor="start" x="845.5" y="-796" font-family="Inter" font-size="10.00">+ setNow(time : LocalDateTime) : void</text>
+<text text-anchor="start" x="845.5" y="-783" font-family="Inter" font-size="10.00">+ user(id : String) : User</text>
+<text text-anchor="start" x="845.5" y="-770" font-family="Inter" font-size="10.00">+ resource(id : String) : Resource</text>
+<text text-anchor="start" x="845.5" y="-757" font-family="Inter" font-size="10.00">+ nextId(prefix : String) : String</text>
+<text text-anchor="start" x="845.5" y="-744" font-family="Inter" font-size="10.00">+ notify(userId : String, message : String) : void</text>
+<text text-anchor="start" x="845.5" y="-731" font-family="Inter" font-size="10.00">+ log(line : String) : void</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="843.5,-922 843.5,-922 1072.5,-922 1072.5,-922 843.5,-922"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="843.5,-818 843.5,-818 1072.5,-818 1072.5,-818 843.5,-818"/>
+<polygon fill="none" stroke="#2b3645" points="843,-726 843,-952 1072,-952 1072,-726 843,-726"/>
+</g>
+<g id="edge4" class="edge">
+<title>CampusData&#45;&gt;User</title>
+<path fill="none" stroke="#2b3645" d="M833.27,-761.87C782.32,-732.97 721.91,-701.62 664.5,-679 605.13,-655.61 573.47,-685.09 525.5,-643 490.2,-612.03 470.05,-563.44 458.68,-521.86"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="833.29,-761.88 839.77,-761.43 842.67,-767.23 836.2,-767.68 833.29,-761.88"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="456.39,-513.1 462.59,-520.78 457.53,-517.45 458.67,-521.81 458.67,-521.81 458.67,-521.81 457.53,-517.45 454.75,-522.83 456.39,-513.1 456.39,-513.1"/>
+<text text-anchor="middle" x="703" y="-682" font-family="Inter" font-size="10.00">users</text>
+<text text-anchor="middle" x="466.61" y="-522.92" font-family="Inter" font-size="10.00">0..*</text>
+<text text-anchor="middle" x="826.73" y="-763.42" font-family="Inter" font-size="10.00">1</text>
+</g>
+<g id="edge3" class="edge">
+<title>CampusData&#45;&gt;Reservation</title>
+<path fill="none" stroke="#2b3645" d="M1081.83,-773.4C1143.51,-738.64 1217.46,-692.74 1277.5,-643 1281.66,-639.55 1285.82,-636 1289.96,-632.38"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1081.46,-773.61 1078.51,-779.39 1072.04,-778.88 1074.99,-773.1 1081.46,-773.61"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1296.91,-626.2 1292.87,-635.21 1293.55,-629.19 1290.18,-632.18 1290.18,-632.18 1290.18,-632.18 1293.55,-629.19 1287.49,-629.15 1296.91,-626.2 1296.91,-626.2"/>
+<text text-anchor="middle" x="1257.5" y="-682" font-family="Inter" font-size="10.00">reservations</text>
+<text text-anchor="middle" x="1290.56" y="-638.39" font-family="Inter" font-size="10.00">0..*</text>
+<text text-anchor="middle" x="1081.39" y="-763.4" font-family="Inter" font-size="10.00">1</text>
+</g>
+<g id="edge5" class="edge">
+<title>CampusData&#45;&gt;WaitlistEntry</title>
+<path fill="none" stroke="#2b3645" d="M932.01,-715.04C919.47,-654.6 904.68,-583.22 893.37,-528.68"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="932.08,-715.41 936.7,-719.97 934.28,-725.99 929.65,-721.43 932.08,-715.41"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="891.51,-519.73 897.3,-527.72 892.43,-524.13 893.34,-528.54 893.34,-528.54 893.34,-528.54 892.43,-524.13 889.37,-529.36 891.51,-519.73 891.51,-519.73"/>
+<text text-anchor="middle" x="942.5" y="-682" font-family="Inter" font-size="10.00">waitlist</text>
+<text text-anchor="middle" x="901.08" y="-530.05" font-family="Inter" font-size="10.00">0..*</text>
+<text text-anchor="middle" x="924.71" y="-710.66" font-family="Inter" font-size="10.00">1</text>
+</g>
+<g id="edge6" class="edge">
+<title>CampusData&#45;&gt;Notification</title>
+<path fill="none" stroke="#2b3645" d="M983.3,-715.08C997.54,-647.2 1014.68,-565.53 1026.46,-509.39"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="983.23,-715.42 985.64,-721.44 981.01,-725.99 978.59,-719.96 983.23,-715.42"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1028.38,-500.26 1030.49,-509.9 1027.45,-504.66 1026.53,-509.07 1026.53,-509.07 1026.53,-509.07 1027.45,-504.66 1022.57,-508.24 1028.38,-500.26 1028.38,-500.26"/>
+<text text-anchor="middle" x="1018.5" y="-682" font-family="Inter" font-size="10.00">notifications</text>
+<text text-anchor="middle" x="1032.02" y="-513.34" font-family="Inter" font-size="10.00">0..*</text>
+<text text-anchor="middle" x="977.37" y="-707.91" font-family="Inter" font-size="10.00">1</text>
+</g>
+<g id="edge7" class="edge">
+<title>CampusData&#45;&gt;CalendarEvent</title>
+<path fill="none" stroke="#2b3645" d="M1066.13,-717.18C1084.62,-693.51 1102.63,-668.19 1117.5,-643 1141.5,-602.35 1161.26,-553.15 1175.13,-513.67"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1066,-717.34 1065.48,-723.81 1059.3,-725.82 1059.83,-719.35 1066,-717.34"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="1178.17,-504.88 1179.05,-514.71 1176.7,-509.14 1175.23,-513.39 1175.23,-513.39 1175.23,-513.39 1176.7,-509.14 1171.4,-512.06 1178.17,-504.88 1178.17,-504.88"/>
+<text text-anchor="middle" x="1125.5" y="-682" font-family="Inter" font-size="10.00">externalEvents</text>
+<text text-anchor="middle" x="1179.81" y="-518.3" font-family="Inter" font-size="10.00">0..*</text>
+<text text-anchor="middle" x="1062.99" y="-707.75" font-family="Inter" font-size="10.00">1</text>
+</g>
+<g id="node12" class="node">
+<title>Group</title>
+<polygon fill="#d8f1ee" stroke="transparent" points="546.5,-481.5 546.5,-518.5 766.5,-518.5 766.5,-481.5 546.5,-481.5"/>
+<text text-anchor="start" x="635" y="-501.3" font-family="Inter" font-weight="bold" font-size="14.00">Group</text>
+<text text-anchor="start" x="633.5" y="-491.3" font-family="Inter" font-size="9.00" fill="#0d6b63">Composite</text>
+<text text-anchor="start" x="547.5" y="-472.5" font-family="Inter" font-size="10.00">+ kind : String</text>
+<text text-anchor="start" x="547.5" y="-459.5" font-family="Inter" font-size="10.00">&#45; children : List&lt;ResourceComponent&gt;</text>
+<text text-anchor="start" x="547.5" y="-446.5" font-family="Inter" font-size="10.00">+ add(child : ResourceComponent) : void</text>
+<text text-anchor="start" x="547.5" y="-433.5" font-family="Inter" font-size="10.00">+ children() : List&lt;ResourceComponent&gt;</text>
+<text text-anchor="start" x="547.5" y="-420.5" font-family="Inter" font-size="10.00">+ rename(newName : String) : void</text>
+<text text-anchor="start" x="547.5" y="-407.5" font-family="Inter" font-size="10.00">+ leaves() : List&lt;Resource&gt;</text>
+<text text-anchor="start" x="547.5" y="-394.5" font-family="Inter" font-size="10.00">+ totalCapacity() : int</text>
+<text text-anchor="start" x="547.5" y="-381.5" font-family="Inter" font-size="10.00">+ find(targetId : String) : ResourceComponent</text>
+<text text-anchor="start" x="547.5" y="-368.5" font-family="Inter" font-size="10.00">+ toTree() : Map&lt;String, Object&gt;</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="545.5,-481.5 545.5,-481.5 767.5,-481.5 767.5,-481.5 545.5,-481.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="545.5,-455.5 545.5,-455.5 767.5,-455.5 767.5,-455.5 545.5,-455.5"/>
+<polygon fill="none" stroke="#2b3645" points="545.5,-363.5 545.5,-519.5 767.5,-519.5 767.5,-363.5 545.5,-363.5"/>
+</g>
+<g id="edge8" class="edge">
+<title>CampusData&#45;&gt;Group</title>
+<path fill="none" stroke="#2b3645" d="M847.72,-717.29C827.1,-693.18 806.17,-667.67 787.5,-643 759.74,-606.32 731.51,-563.9 708.4,-527.55"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="847.96,-717.57 854.21,-719.32 855,-725.76 848.75,-724.01 847.96,-717.57"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="703.54,-519.89 711.78,-525.32 705.95,-523.69 708.36,-527.49 708.36,-527.49 708.36,-527.49 705.95,-523.69 704.94,-529.66 703.54,-519.89 703.54,-519.89"/>
+<text text-anchor="middle" x="833" y="-682" font-family="Inter" font-size="10.00">root</text>
+<text text-anchor="middle" x="717.02" y="-526.02" font-family="Inter" font-size="10.00">1</text>
+<text text-anchor="middle" x="840.42" y="-716.67" font-family="Inter" font-size="10.00">1</text>
+</g>
+<g id="node11" class="node">
+<title>ResourceComponent</title>
+<polygon fill="#d8f1ee" stroke="transparent" points="479.5,-866 479.5,-903 699.5,-903 699.5,-866 479.5,-866"/>
+<text text-anchor="start" x="517" y="-885.8" font-family="Inter" font-weight="bold" font-style="italic" font-size="14.00">ResourceComponent</text>
+<text text-anchor="start" x="537.5" y="-875.8" font-family="Inter" font-size="9.00" fill="#0d6b63">Component (Composite)</text>
+<text text-anchor="start" x="480.5" y="-857" font-family="Inter" font-size="10.00">+ id : String</text>
+<text text-anchor="start" x="480.5" y="-844" font-family="Inter" font-size="10.00">+ name : String</text>
+<text text-anchor="start" x="480.5" y="-832" font-family="Inter" font-style="italic" font-size="10.00">+ leaves() : List&lt;Resource&gt;</text>
+<text text-anchor="start" x="480.5" y="-819" font-family="Inter" font-style="italic" font-size="10.00">+ totalCapacity() : int</text>
+<text text-anchor="start" x="480.5" y="-806" font-family="Inter" font-style="italic" font-size="10.00">+ toTree() : Map&lt;String, Object&gt;</text>
+<text text-anchor="start" x="480.5" y="-792" font-family="Inter" font-size="10.00">+ add(child : ResourceComponent) : void</text>
+<text text-anchor="start" x="480.5" y="-779" font-family="Inter" font-size="10.00">+ find(targetId : String) : ResourceComponent</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="478.5,-866 478.5,-866 700.5,-866 700.5,-866 478.5,-866"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="478.5,-840 478.5,-840 700.5,-840 700.5,-840 478.5,-840"/>
+<polygon fill="none" stroke="#2b3645" points="478.5,-774 478.5,-904 700.5,-904 700.5,-774 478.5,-774"/>
+</g>
+<g id="edge1" class="edge">
+<title>ResourceComponent&#45;&gt;Group</title>
+<path fill="none" stroke="#2b3645" d="M600.71,-764.75C604.92,-737.77 609.82,-706.98 614.5,-679 623.42,-625.74 634.06,-565.84 642.4,-519.66"/>
+<polygon fill="none" stroke="#2b3645" points="597.58,-764.36 599.31,-773.74 603.8,-765.33 597.58,-764.36"/>
+</g>
+<g id="edge2" class="edge">
+<title>ResourceComponent&#45;&gt;Resource</title>
+<path fill="none" stroke="#2b3645" d="M518.36,-767.51C488.21,-738.9 452.1,-706.25 417.5,-679 394.84,-661.15 383.62,-663.67 363.5,-643 344.65,-623.63 327.16,-600.98 311.59,-578.02"/>
+<polygon fill="none" stroke="#2b3645" points="516.41,-770 525.1,-773.93 520.75,-765.44 516.41,-770"/>
+</g>
+<g id="edge9" class="edge">
+<title>Group&#45;&gt;ResourceComponent</title>
+<path fill="none" stroke="#2b3645" d="M641.54,-530.84C629.63,-601.12 613.16,-698.31 601.97,-764.41"/>
+<polygon fill="none" stroke="#2b3645" points="641.6,-530.44 638.95,-524.52 643.41,-519.8 646.05,-525.72 641.6,-530.44"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="600.41,-773.58 597.92,-764.03 601.17,-769.14 601.92,-764.7 601.92,-764.7 601.92,-764.7 601.17,-769.14 605.91,-765.38 600.41,-773.58 600.41,-773.58"/>
+<text text-anchor="middle" x="635" y="-682" font-family="Inter" font-size="10.00">children</text>
+<text text-anchor="middle" x="596.17" y="-755.65" font-family="Inter" font-size="10.00">0..*</text>
+<text text-anchor="middle" x="647.65" y="-532.72" font-family="Inter" font-size="10.00">1</text>
+</g>
+<g id="edge11" class="edge">
+<title>Resource&#45;&gt;Role</title>
+<path fill="none" stroke="#2b3645" d="M305.27,-304.86C324.03,-268.32 344.69,-228.95 364.5,-193 369.5,-183.92 374.84,-174.5 380.22,-165.14"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="384.75,-157.3 383.76,-167.12 382.5,-161.2 380.25,-165.09 380.25,-165.09 380.25,-165.09 382.5,-161.2 376.74,-163.07 384.75,-157.3 384.75,-157.3"/>
+<text text-anchor="middle" x="395.5" y="-196" font-family="Inter" font-size="10.00">allowedRoles</text>
+<text text-anchor="middle" x="383.35" y="-170.74" font-family="Inter" font-size="10.00">1..*</text>
+<text text-anchor="middle" x="305.89" y="-286.37" font-family="Inter" font-size="10.00">*</text>
+</g>
+<g id="edge12" class="edge">
+<title>Resource&#45;&gt;ResourceType</title>
+<path fill="none" stroke="#2b3645" d="M169.46,-304.79C140.86,-247.75 109.07,-184.34 86.51,-139.36"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="82.41,-131.18 90.07,-137.41 84.43,-135.21 86.45,-139.23 86.45,-139.23 86.45,-139.23 84.43,-135.21 82.83,-141.05 82.41,-131.18 82.41,-131.18"/>
+<text text-anchor="middle" x="126.5" y="-196" font-family="Inter" font-size="10.00">type</text>
+<text text-anchor="middle" x="94.96" y="-138.62" font-family="Inter" font-size="10.00">1</text>
+<text text-anchor="middle" x="156.91" y="-292.36" font-family="Inter" font-size="10.00">*</text>
+</g>
+<g id="edge10" class="edge">
+<title>Resource&#45;&gt;MaintenanceWindow</title>
+<path fill="none" stroke="#2b3645" d="M230.13,-293.83C229.19,-260.67 228.78,-225.63 229.5,-193 229.9,-175.03 230.64,-155.48 231.44,-137.74"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="230.14,-294.2 233.9,-299.49 230.46,-304.99 226.7,-299.7 230.14,-294.2"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="231.86,-128.65 235.49,-137.83 231.65,-133.14 231.45,-137.64 231.45,-137.64 231.45,-137.64 231.65,-133.14 227.4,-137.45 231.86,-128.65 231.86,-128.65"/>
+<text text-anchor="middle" x="260" y="-196" font-family="Inter" font-size="10.00">maintenance</text>
+<text text-anchor="middle" x="237.95" y="-140.95" font-family="Inter" font-size="10.00">0..*</text>
+<text text-anchor="middle" x="223.27" y="-288.2" font-family="Inter" font-size="10.00">1</text>
+</g>
+</g>
+</svg>

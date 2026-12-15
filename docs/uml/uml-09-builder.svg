@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="432pt" height="890pt"
+ viewBox="0.00 0.00 431.60 889.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 860.8)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-28.8,28.8 -28.8,-860.8 402.8,-860.8 402.8,28.8 -28.8,28.8"/>
+<text text-anchor="start" x="19" y="-808.2" font-family="Inter" font-weight="bold" font-size="26.00">Builder (creational, bonus)</text>
+<g id="node1" class="node">
+<title>User</title>
+<polygon fill="#e8edf3" stroke="transparent" points="1,-177.5 1,-206.5 121,-206.5 121,-177.5 1,-177.5"/>
+<text text-anchor="start" x="44.5" y="-189.3" font-family="Inter" font-weight="bold" font-size="14.00">User</text>
+<text text-anchor="start" x="2" y="-168.5" font-family="Inter" font-size="10.00">+ id : String</text>
+<text text-anchor="start" x="2" y="-155.5" font-family="Inter" font-size="10.00">+ username : String</text>
+<text text-anchor="start" x="2" y="-142.5" font-family="Inter" font-size="10.00">+ password : String</text>
+<text text-anchor="start" x="2" y="-129.5" font-family="Inter" font-size="10.00">+ name : String</text>
+<text text-anchor="start" x="2" y="-116.5" font-family="Inter" font-size="10.00">+ role : Role</text>
+<text text-anchor="start" x="2" y="-103.5" font-family="Inter" font-size="10.00">+ safetyOfficer : boolean</text>
+<text text-anchor="start" x="2" y="-90.5" font-family="Inter" font-size="10.00">+ trainings : Set&lt;String&gt;</text>
+<text text-anchor="start" x="4" y="-72.3" font-family="Inter" font-size="14.00"> </text>
+<polygon fill="#2b3645" stroke="#2b3645" points="0,-177.5 0,-177.5 122,-177.5 122,-177.5 0,-177.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="0,-86.5 0,-86.5 122,-86.5 122,-86.5 0,-86.5"/>
+<polygon fill="none" stroke="#2b3645" points="0,-65 0,-208 122,-208 122,-65 0,-65"/>
+</g>
+<g id="node2" class="node">
+<title>BookingRequest</title>
+<polygon fill="#dbe9fb" stroke="transparent" points="101,-456 101,-503 227,-503 227,-456 101,-456"/>
+<text text-anchor="start" x="142" y="-489" font-family="Inter" font-size="10.00">«record»</text>
+<text text-anchor="start" x="108" y="-475.8" font-family="Inter" font-weight="bold" font-size="14.00">BookingRequest</text>
+<text text-anchor="start" x="128" y="-465.8" font-family="Inter" font-size="9.00" fill="#0b5cab">Product (Builder)</text>
+<text text-anchor="start" x="102" y="-447" font-family="Inter" font-size="10.00">user : User</text>
+<text text-anchor="start" x="102" y="-434" font-family="Inter" font-size="10.00">resource : Resource</text>
+<text text-anchor="start" x="102" y="-421" font-family="Inter" font-size="10.00">start : LocalDateTime</text>
+<text text-anchor="start" x="102" y="-408" font-family="Inter" font-size="10.00">end : LocalDateTime</text>
+<text text-anchor="start" x="102" y="-395" font-family="Inter" font-size="10.00">purpose : String</text>
+<text text-anchor="start" x="102" y="-382" font-family="Inter" font-size="10.00">attendees : int</text>
+<text text-anchor="start" x="104" y="-363.8" font-family="Inter" font-size="14.00"> </text>
+<polygon fill="#2b3645" stroke="#2b3645" points="100,-456 100,-456 228,-456 228,-456 100,-456"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="100,-378 100,-378 228,-378 228,-378 100,-378"/>
+<polygon fill="none" stroke="#2b3645" points="100,-356 100,-504 228,-504 228,-356 100,-356"/>
+</g>
+<g id="edge1" class="edge">
+<title>BookingRequest&#45;&gt;User</title>
+<path fill="none" stroke="#2b3645" d="M138.14,-355.82C123.17,-313.45 104.32,-260.09 88.99,-216.73"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="85.98,-208.19 92.8,-215.33 87.48,-212.44 88.98,-216.68 88.98,-216.68 88.98,-216.68 87.48,-212.44 85.16,-218.03 85.98,-208.19 85.98,-208.19"/>
+<text text-anchor="middle" x="136" y="-312" font-family="Inter" font-size="10.00">user</text>
+<text text-anchor="middle" x="97.19" y="-217.11" font-family="Inter" font-size="10.00">1</text>
+<text text-anchor="middle" x="126.94" y="-341.9" font-family="Inter" font-size="10.00">*</text>
+</g>
+<g id="node4" class="node">
+<title>Resource</title>
+<polygon fill="#d8f1ee" stroke="transparent" points="163,-234.5 163,-271.5 373,-271.5 373,-234.5 163,-234.5"/>
+<text text-anchor="start" x="236" y="-254.3" font-family="Inter" font-weight="bold" font-size="14.00">Resource</text>
+<text text-anchor="start" x="258.5" y="-244.3" font-family="Inter" font-size="9.00" fill="#0d6b63">Leaf</text>
+<text text-anchor="start" x="164" y="-225.5" font-family="Inter" font-size="10.00">+ type : ResourceType</text>
+<text text-anchor="start" x="164" y="-212.5" font-family="Inter" font-size="10.00">+ capacity : int</text>
+<text text-anchor="start" x="164" y="-199.5" font-family="Inter" font-size="10.00">+ features : List&lt;String&gt;</text>
+<text text-anchor="start" x="164" y="-186.5" font-family="Inter" font-size="10.00">+ accessible : boolean</text>
+<text text-anchor="start" x="164" y="-173.5" font-family="Inter" font-size="10.00">+ owner : String</text>
+<text text-anchor="start" x="164" y="-160.5" font-family="Inter" font-size="10.00">+ building : String</text>
+<text text-anchor="start" x="164" y="-147.5" font-family="Inter" font-size="10.00">+ requiredTraining : String</text>
+<text text-anchor="start" x="164" y="-134.5" font-family="Inter" font-size="10.00">+ openHour : int</text>
+<text text-anchor="start" x="164" y="-121.5" font-family="Inter" font-size="10.00">+ closeHour : int</text>
+<text text-anchor="start" x="164" y="-108.5" font-family="Inter" font-size="10.00">+ checkInOpens : int</text>
+<text text-anchor="start" x="164" y="-95.5" font-family="Inter" font-size="10.00">+ noShowGrace : int</text>
+<text text-anchor="start" x="164" y="-82.5" font-family="Inter" font-size="10.00">+ calendarSync : boolean</text>
+<text text-anchor="start" x="164" y="-69.5" font-family="Inter" font-size="10.00">+ allowedRoles : Set&lt;Role&gt;</text>
+<text text-anchor="start" x="164" y="-56.5" font-family="Inter" font-size="10.00">+ approval : ApprovalStrategy</text>
+<text text-anchor="start" x="164" y="-43.5" font-family="Inter" font-size="10.00">+ maintenance : List&lt;MaintenanceWindow&gt;</text>
+<text text-anchor="start" x="164" y="-30.5" font-family="Inter" font-size="10.00">+ leaves() : List&lt;Resource&gt;</text>
+<text text-anchor="start" x="164" y="-17.5" font-family="Inter" font-size="10.00">+ totalCapacity() : int</text>
+<text text-anchor="start" x="164" y="-4.5" font-family="Inter" font-size="10.00">+ toTree() : Map&lt;String, Object&gt;</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="162,-234.5 162,-234.5 374,-234.5 374,-234.5 162,-234.5"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="162,-39.5 162,-39.5 374,-39.5 374,-39.5 162,-39.5"/>
+<polygon fill="none" stroke="#2b3645" points="162,0 162,-273 374,-273 374,0 162,0"/>
+</g>
+<g id="edge2" class="edge">
+<title>BookingRequest&#45;&gt;Resource</title>
+<path fill="none" stroke="#2b3645" d="M190.11,-355.82C198.16,-333.24 207.33,-307.55 216.48,-281.91"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="219.58,-273.22 220.37,-283.06 218.07,-277.46 216.55,-281.7 216.55,-281.7 216.55,-281.7 218.07,-277.46 212.74,-280.33 219.58,-273.22 219.58,-273.22"/>
+<text text-anchor="middle" x="227.5" y="-312" font-family="Inter" font-size="10.00">resource</text>
+<text text-anchor="middle" x="221.08" y="-286.65" font-family="Inter" font-size="10.00">1</text>
+<text text-anchor="middle" x="188.61" y="-337.39" font-family="Inter" font-size="10.00">*</text>
+</g>
+<g id="node3" class="node">
+<title>BookingRequestBuilder</title>
+<polygon fill="#dbe9fb" stroke="transparent" points="25,-757 25,-794 303,-794 303,-757 25,-757"/>
+<text text-anchor="start" x="83.5" y="-776.8" font-family="Inter" font-weight="bold" font-size="14.00">BookingRequestBuilder</text>
+<text text-anchor="start" x="148.5" y="-766.8" font-family="Inter" font-size="9.00" fill="#0b5cab">Builder</text>
+<text text-anchor="start" x="26" y="-748" font-family="Inter" font-size="10.00">&#45; user : User</text>
+<text text-anchor="start" x="26" y="-735" font-family="Inter" font-size="10.00">&#45; resource : Resource</text>
+<text text-anchor="start" x="26" y="-722" font-family="Inter" font-size="10.00">&#45; start : LocalDateTime</text>
+<text text-anchor="start" x="26" y="-709" font-family="Inter" font-size="10.00">&#45; end : LocalDateTime</text>
+<text text-anchor="start" x="26" y="-696" font-family="Inter" font-size="10.00">&#45; purpose : String</text>
+<text text-anchor="start" x="26" y="-683" font-family="Inter" font-size="10.00">&#45; attendees : int</text>
+<text text-anchor="start" x="26" y="-671" font-family="Inter" text-decoration="underline" font-size="10.00">+ forUser(user : User) : BookingRequestBuilder</text>
+<text text-anchor="start" x="26" y="-657" font-family="Inter" font-size="10.00">+ resource(resource : Resource) : BookingRequestBuilder</text>
+<text text-anchor="start" x="26" y="-644" font-family="Inter" font-size="10.00">+ from(start : LocalDateTime) : BookingRequestBuilder</text>
+<text text-anchor="start" x="26" y="-631" font-family="Inter" font-size="10.00">+ to(end : LocalDateTime) : BookingRequestBuilder</text>
+<text text-anchor="start" x="26" y="-618" font-family="Inter" font-size="10.00">+ purpose(purpose : String) : BookingRequestBuilder</text>
+<text text-anchor="start" x="26" y="-605" font-family="Inter" font-size="10.00">+ attendees(attendees : int) : BookingRequestBuilder</text>
+<text text-anchor="start" x="26" y="-592" font-family="Inter" font-size="10.00">+ build() : BookingRequest</text>
+<polygon fill="#2b3645" stroke="#2b3645" points="24,-757 24,-757 304,-757 304,-757 24,-757"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="24,-679 24,-679 304,-679 304,-679 24,-679"/>
+<polygon fill="none" stroke="#2b3645" points="24,-587 24,-795 304,-795 304,-587 24,-587"/>
+</g>
+<g id="edge3" class="edge">
+<title>BookingRequestBuilder&#45;&gt;BookingRequest</title>
+<path fill="none" stroke="#2b3645" stroke-dasharray="5,2" d="M164,-586.89C164,-562.48 164,-536.77 164,-513.42"/>
+<polygon fill="#2b3645" stroke="#2b3645" points="164,-504.25 168.05,-513.25 164,-508.75 164,-513.25 164,-513.25 164,-513.25 164,-508.75 159.95,-513.25 164,-504.25 164,-504.25"/>
+<text text-anchor="middle" x="184" y="-543" font-family="Inter" font-size="10.00">«builds»</text>
+</g>
+</g>
+</svg>
